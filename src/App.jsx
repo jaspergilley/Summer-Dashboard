@@ -89,26 +89,26 @@ const PHASES=[
 
 const WK=[
   {w:1,dt:"Apr 25–May 1",ph:"Content",c:"#5B5FC7",fo:"P/S: Sensation, Perception, Vision (FC6)",
-    bk:[{t:"AM 3h",d:"P/S: KA 300-pg doc — 6A (Sensing the Environment). Make Anki cards for every term.",x:"ps"},{t:"MID 1.5h",d:"CARS: 2 Jack Westin passages timed (10 min). Review logic of every wrong answer.",x:"cars"},{t:"PM 1.5h",d:"Review: Orgo mechanisms (SN1/SN2, E1/E2, carbonyls) from CHEM 233.",x:"sci"}],
-    ml:"6A complete. Orgo refreshed. CARS habit established."},
+    bk:[{t:"AM 2.5h",d:"P/S: KA 300-pg doc — 6A (Sensing the Environment). Make Anki cards for every term.",x:"ps"},{t:"MID 1.5h",d:"CARS: 2 Jack Westin passages timed (10 min). Review logic of every wrong answer.",x:"cars"},{t:"PM 2h",d:"Review: Orgo mechanisms (SN1/SN2, E1/E2, carbonyls) from CHEM 233. Revisit amino acid structures & properties (1A).",x:"sci"}],
+    ml:"6A complete. Orgo refreshed. Amino acids revisited. CARS habit established."},
   {w:2,dt:"May 2–8",ph:"Content",c:"#5B5FC7",fo:"P/S: Cognition, Memory, Language, Emotion (FC6–7)",
-    bk:[{t:"AM 3h",d:"P/S: 6B (Cognition, Memory, Consciousness) + 6C (Emotion, Stress) + Anki.",x:"ps"},{t:"MID 1.5h",d:"CARS: 2 passages. Start annotating main idea per paragraph.",x:"cars"},{t:"PM 1.5h",d:"Review: CAPS 205/206 organ systems — cardiovascular, renal, respiratory.",x:"sci"}],
-    ml:"FC6 complete. 120+ Anki cards. Physiology reviewed."},
+    bk:[{t:"AM 2.5h",d:"P/S: 6B (Cognition, Memory, Consciousness) + 6C (Emotion, Stress) + Anki.",x:"ps"},{t:"MID 1.5h",d:"CARS: 2 passages. Start annotating main idea per paragraph.",x:"cars"},{t:"PM 2h",d:"Review: CAPS 205/206 organ systems — cardiovascular, renal, respiratory. Revisit metabolism pathways (1D) & molecular bio (1B).",x:"sci"}],
+    ml:"FC6 complete. 120+ Anki cards. Physiology + metabolism reviewed."},
   {w:3,dt:"May 9–15",ph:"Content",c:"#5B5FC7",fo:"P/S: Behavior, Personality, Disorders, Learning (FC7)",
-    bk:[{t:"AM 3h",d:"P/S: 7A (Personality, Disorders, Motivation) + 7B (Social Processes) + 7C (Learning).",x:"ps"},{t:"MID 1.5h",d:"CARS: 2–3 passages. Target 8–9 min/passage.",x:"cars"},{t:"PM 1.5h",d:"Physics equations + Gen Chem calculations + Bio passages.",x:"sci"}],
-    ml:"FC7 complete. 250+ Anki cards. Sat: Diagnostic FL (3rd party)."},
+    bk:[{t:"AM 2.5h",d:"P/S: 7A (Personality, Disorders, Motivation) + 7B (Social Processes) + 7C (Learning).",x:"ps"},{t:"MID 1.5h",d:"CARS: 2–3 passages. Target 8–9 min/passage.",x:"cars"},{t:"PM 2h",d:"Review: Physics equations (4A–4E) + Gen Chem calculations + Bio passages. Revisit genetics (1C) & organ systems (3A–3B).",x:"sci"}],
+    ml:"FC7 complete. 250+ Anki cards. Covered topics revisited. Sat: Diagnostic FL (3rd party)."},
   {w:4,dt:"May 16–22",ph:"Practice",c:"#2B8A3E",fo:"P/S: Self, Social, Culture (FC8–10) + FL Review",
-    bk:[{t:"AM 2.5h",d:"P/S: 8A–8C (Self & Social) + 9A–9B (Culture, Demographics) + 10A (Inequality).",x:"ps"},{t:"MID 1.5h",d:"CARS: Begin AAMC CARS Qbank. Review reasoning behind every answer.",x:"cars"},{t:"PM 2h",d:"FL1 deep review + AAMC Qbanks (Bio, Chem, P/S). BCCRH lit review evenings.",x:"sci"}],
-    ml:"ALL P/S content complete. FL 1 reviewed. BCCRH started."},
+    bk:[{t:"AM 2.5h",d:"P/S: 8A–8C (Self & Social) + 9A–9B (Culture, Demographics) + 10A (Inequality).",x:"ps"},{t:"MID 1.5h",d:"CARS: Begin AAMC CARS Qbank. Review reasoning behind every answer.",x:"cars"},{t:"PM 2.5h",d:"FL1 deep review + AAMC Qbanks (Bio, Chem, P/S). Revisit covered B/B topics (1A–1D, 2A–2C) with practice passages. BCCRH lit review evenings.",x:"sci"}],
+    ml:"ALL P/S content complete. FL 1 reviewed. Covered topics reinforced. BCCRH started."},
   {w:5,dt:"May 23–28",ph:"Practice",c:"#2B8A3E",fo:"Section Banks + FL 2 + P/S Consolidation",
-    bk:[{t:"AM 2h",d:"AAMC Section Banks: B/B + C/P (focus on passage reasoning, not recall).",x:"sci"},{t:"MID 1.5h",d:"CARS: AAMC CARS Qbank daily.",x:"cars"},{t:"PM 2.5h",d:"P/S: Anki review + AAMC P/S Section Bank (hardest P/S practice). BCCRH draft.",x:"ps"}],
-    ml:"Sat May 23: FL 2. Section Banks ~40%. BCCRH intro drafted."},
+    bk:[{t:"AM 2h",d:"AAMC Section Banks: B/B + C/P (focus on passage reasoning, not recall).",x:"sci"},{t:"MID 1.5h",d:"CARS: AAMC CARS Qbank daily.",x:"cars"},{t:"PM 2.5h",d:"P/S: Anki review + AAMC P/S Section Bank. 30 min dedicated review of covered C/P topics (5A–5E) & Gen Chem (4A–4E). BCCRH draft.",x:"ps"}],
+    ml:"Sat May 23: FL 2. Section Banks ~40%. Old topics revisited. BCCRH intro drafted."},
   {w:6,dt:"Jun 2–9",ph:"AAMC",c:"#E8590C",fo:"Finish Section Banks + AAMC FL 1",
-    bk:[{t:"AM 2.5h",d:"Finish all AAMC Section Banks. Review every wrong answer by content category.",x:"sci"},{t:"MID 1.5h",d:"CARS: Finish AAMC CARS Qbank.",x:"cars"},{t:"PM 2h",d:"P/S: Weak areas from SB + Anki + targeted KA videos for hard FC7/FC8 topics.",x:"ps"}],
-    ml:"Sat Jun 6: AAMC FL 1. All Section Banks done."},
+    bk:[{t:"AM 2.5h",d:"Finish all AAMC Section Banks. Review every wrong answer by content category.",x:"sci"},{t:"MID 1.5h",d:"CARS: Finish AAMC CARS Qbank.",x:"cars"},{t:"PM 2.5h",d:"P/S: Weak areas from SB + Anki + targeted KA videos for hard FC7/FC8 topics. 45 min cumulative review: cycle through all covered topics from Wk 1–5 using practice passages.",x:"ps"}],
+    ml:"Sat Jun 6: AAMC FL 1. All Section Banks done. Comprehensive review of old topics."},
   {w:7,dt:"Jun 13–19",ph:"Final",c:"#862E9C",fo:"AAMC FLs 2 & 3 + Error Journal",
-    bk:[{t:"AM 2h",d:"FL review → error journal: categorize misses by CC (1A, 5E, 7B, etc).",x:"fl"},{t:"MID 1.5h",d:"CARS: AAMC materials only. Tighten passage strategy.",x:"cars"},{t:"PM 2.5h",d:"Targeted drills on FL weak CCs. Orgo mechanisms, P/S terms, calculations.",x:"sci"}],
-    ml:"Tue Jun 16: AAMC FL 2. Sat Jun 20: AAMC FL 3."},
+    bk:[{t:"AM 2h",d:"FL review → error journal: categorize misses by CC (1A, 5E, 7B, etc).",x:"fl"},{t:"MID 1.5h",d:"CARS: AAMC materials only. Tighten passage strategy.",x:"cars"},{t:"PM 3h",d:"Targeted drills on FL weak CCs. 1h dedicated review rotation: Orgo mechanisms (5C–5D), Bio systems (3A–3B), metabolism (1D), genetics (1C). Cycle through all old topics by CC.",x:"sci"}],
+    ml:"Tue Jun 16: AAMC FL 2. Sat Jun 20: AAMC FL 3. Old topics systematically revisited."},
   {w:8,dt:"Jun 20–25",ph:"Final",c:"#862E9C",fo:"AAMC FL 4 + Wind Down",
     bk:[{t:"Jun 20–22",d:"AAMC FL 4 + thorough review + final pass on weakest CCs.",x:"fl"},{t:"Jun 23–24",d:"Light: error journal review, P/S Anki, CARS timing. No new content.",x:"cars"},{t:"Jun 25",d:"REST — no studying. Prep materials, ID, snacks. Sleep early.",x:"rest"}],
     ml:"All AAMC FLs done. Ready for June 26."},
@@ -332,7 +332,7 @@ export default function App(){
                 <p style={{margin:"2px 0 0",fontSize:9,opacity:0.6}}>{sm.mastered} mastered · {sm.learning} learning · {sm.notStarted} new</p>
               </div>})}
           </div>
-          <p style={{margin:0,fontSize:10,opacity:0.6}}>Strategy: ~60% time on P/S + CARS (uncovered). ~25% practice & FLs. ~15% science review.</p>
+          <p style={{margin:0,fontSize:10,opacity:0.6}}>Strategy: ~50% time on P/S + CARS (uncovered). ~25% practice & FLs. ~25% review of covered topics (Orgo, Bio, Gen Chem, Physics).</p>
         </div>
 
         {/* Stats Row */}
@@ -419,41 +419,41 @@ export default function App(){
       {/* ═══ MCAT MAP ═══ */}
       {tab==="mcat"&&<div>
         <Hd t="AAMC Content Outline" s="Click topics to cycle: Not Started → Learning → Mastered"/>
-        {SECTIONS.map(sec=>{const sm=sectionMastery.find(s=>s.id===sec.id);return<div key={sec.id} style={{marginBottom:16}}>
-          <div style={{display:"flex",alignItems:"center",gap:7,marginBottom:6}}>
-            <div style={{width:10,height:10,borderRadius:3,background:sec.color}}/><span style={{fontWeight:700,fontSize:14}}>{sec.name}</span>
+        {SECTIONS.map(sec=>{const sm=sectionMastery.find(s=>s.id===sec.id);return<div key={sec.id} style={{marginBottom:20}}>
+          <div style={{display:"flex",alignItems:"center",gap:8,marginBottom:8}}>
+            <div style={{width:12,height:12,borderRadius:3,background:sec.color}}/><span style={{fontWeight:700,fontSize:17}}>{sec.name}</span>
             <Tg t={`${sec.qs} Qs`} c={sec.color}/><Tg t={`${sec.mins} min`} c={sec.color}/>
             {sm&&<Tg t={`${sm.mastered}/${sm.total} mastered`} c={sm.mastered===sm.total?"#0CA678":sec.color}/>}
           </div>
-          <div style={{display:"flex",gap:4,flexWrap:"wrap",marginBottom:8}}>
-            {sec.disc.map((d,i)=><span key={i} style={{fontSize:10,color:t2,background:"#F5F3F0",padding:"2px 7px",borderRadius:4}}>{d.n} <strong>{d.p}%</strong></span>)}
+          <div style={{display:"flex",gap:5,flexWrap:"wrap",marginBottom:10}}>
+            {sec.disc.map((d,i)=><span key={i} style={{fontSize:11,color:t2,background:"#F5F3F0",padding:"3px 9px",borderRadius:4}}>{d.n} <strong>{d.p}%</strong></span>)}
           </div>
           {sec.fcs.map(fc=>{const isOpen=xFC===fc.id;const fcMast=fc.cats.reduce((a,c)=>a+catMastery[c.id].mastered,0);const fcTotal=fc.cats.reduce((a,c)=>a+catMastery[c.id].total,0);
-            return<div key={fc.id} style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,marginBottom:6,overflow:"hidden"}}>
-              <div onClick={()=>setXFC(isOpen?null:fc.id)} style={{padding:"11px 14px",cursor:"pointer",display:"flex",alignItems:"center",gap:8}}
+            return<div key={fc.id} style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,marginBottom:8,overflow:"hidden"}}>
+              <div onClick={()=>setXFC(isOpen?null:fc.id)} style={{padding:"13px 16px",cursor:"pointer",display:"flex",alignItems:"center",gap:10}}
                 onMouseEnter={e=>e.currentTarget.style.background="#F8F7F5"} onMouseLeave={e=>e.currentTarget.style.background="transparent"}>
-                <div style={{width:28,height:28,borderRadius:6,background:sec.color+"12",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:M,fontSize:10,fontWeight:600,color:sec.color,flexShrink:0}}>{fc.p}%</div>
+                <div style={{width:34,height:34,borderRadius:7,background:sec.color+"12",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:M,fontSize:12,fontWeight:600,color:sec.color,flexShrink:0}}>{fc.p}%</div>
                 <div style={{flex:1}}>
-                  <p style={{margin:0,fontSize:12,fontWeight:600}}>{fc.id}: {fc.name}</p>
-                  <p style={{margin:"1px 0 0",fontSize:10,color:t2}}>{fc.cats.length} categories · {fcMast}/{fcTotal} topics mastered</p>
+                  <p style={{margin:0,fontSize:14,fontWeight:600}}>{fc.id}: {fc.name}</p>
+                  <p style={{margin:"2px 0 0",fontSize:11,color:t2}}>{fc.cats.length} categories · {fcMast}/{fcTotal} topics mastered</p>
                 </div>
-                <div style={{width:32,height:4,background:"#EDEBE8",borderRadius:100,overflow:"hidden",flexShrink:0}}><div style={{width:`${fcTotal?Math.round(fcMast/fcTotal*100):0}%`,height:"100%",background:sec.color,borderRadius:100}}/></div>
-                <span style={{fontSize:14,color:t2,transition:"transform 0.2s",transform:isOpen?"rotate(180deg)":"none"}}>▾</span>
+                <div style={{width:40,height:5,background:"#EDEBE8",borderRadius:100,overflow:"hidden",flexShrink:0}}><div style={{width:`${fcTotal?Math.round(fcMast/fcTotal*100):0}%`,height:"100%",background:sec.color,borderRadius:100}}/></div>
+                <span style={{fontSize:16,color:t2,transition:"transform 0.2s",transform:isOpen?"rotate(180deg)":"none"}}>▾</span>
               </div>
               {isOpen&&<div style={{borderTop:`1px solid ${bd}`}}>
-                {fc.cats.map(cat=>{const cm=catMastery[cat.id];const st=catStatus[cat.id];const res=TOPIC_RESOURCES[cat.id];return<div key={cat.id} style={{padding:"10px 14px",borderBottom:`1px solid ${bd}`}}>
-                  <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:4,flexWrap:"wrap"}}>
-                    <span style={{fontFamily:M,fontSize:10,fontWeight:600,color:sec.color}}>{cat.id}</span>
-                    <span style={{fontSize:12,fontWeight:600}}>{cat.name}</span>
-                    <span style={{fontSize:8,fontWeight:700,letterSpacing:1,color:statusColors[st],background:statusColors[st]+"10",padding:"1px 5px",borderRadius:3}}>{statusLabels[st]}</span>
-                    <span style={{fontSize:9,fontFamily:M,color:t2,marginLeft:"auto"}}>{cm.mastered}/{cm.total} mastered</span>
+                {fc.cats.map(cat=>{const cm=catMastery[cat.id];const st=catStatus[cat.id];const res=TOPIC_RESOURCES[cat.id];return<div key={cat.id} style={{padding:"12px 16px",borderBottom:`1px solid ${bd}`}}>
+                  <div style={{display:"flex",alignItems:"center",gap:7,marginBottom:5,flexWrap:"wrap"}}>
+                    <span style={{fontFamily:M,fontSize:12,fontWeight:600,color:sec.color}}>{cat.id}</span>
+                    <span style={{fontSize:14,fontWeight:600}}>{cat.name}</span>
+                    <span style={{fontSize:9,fontWeight:700,letterSpacing:1,color:statusColors[st],background:statusColors[st]+"10",padding:"2px 6px",borderRadius:3}}>{statusLabels[st]}</span>
+                    <span style={{fontSize:10,fontFamily:M,color:t2,marginLeft:"auto"}}>{cm.mastered}/{cm.total} mastered</span>
                   </div>
-                  {cat.courses.length>0&&<p style={{margin:"0 0 4px",fontSize:10,color:t2}}>Courses: {cat.courses.join(", ")}</p>}
-                  <div style={{display:"flex",flexWrap:"wrap",gap:3,marginBottom:res?6:0}}>
-                    {cat.topics.map((tp,ti)=>{const st=getTS(cat.id,ti);return<span key={ti} onClick={e=>{e.stopPropagation();cycleTopicStatus(cat.id,ti)}} style={{fontSize:9,color:st===2?"#fff":tx,background:st===2?"#0CA678":st===1?"#FFF3BF":cat.covered?"#F5F3F0":"#FFF0F0",padding:"2px 6px",borderRadius:3,border:`1px solid ${st===2?"#0CA678":st===1?"#F59F00":cat.covered?bd:"#E0313115"}`,cursor:"pointer",userSelect:"none",transition:"all 0.15s"}}>{st===2&&"✓ "}{tp}</span>})}
+                  {cat.courses.length>0&&<p style={{margin:"0 0 5px",fontSize:11,color:t2}}>Courses: {cat.courses.join(", ")}</p>}
+                  <div style={{display:"flex",flexWrap:"wrap",gap:4,marginBottom:res?8:0}}>
+                    {cat.topics.map((tp,ti)=>{const st=getTS(cat.id,ti);return<span key={ti} onClick={e=>{e.stopPropagation();cycleTopicStatus(cat.id,ti)}} style={{fontSize:10,color:st===2?"#fff":tx,background:st===2?"#0CA678":st===1?"#FFF3BF":cat.covered?"#F5F3F0":"#FFF0F0",padding:"3px 8px",borderRadius:4,border:`1px solid ${st===2?"#0CA678":st===1?"#F59F00":cat.covered?bd:"#E0313115"}`,cursor:"pointer",userSelect:"none",transition:"all 0.15s"}}>{st===2&&"✓ "}{tp}</span>})}
                   </div>
-                  {res&&<div style={{display:"flex",flexWrap:"wrap",gap:3,marginTop:4}}>
-                    {Object.entries(res).filter(([,v])=>v!=="—").map(([k,v])=><span key={k} style={{fontSize:8,color:"#5B5FC7",background:"#5B5FC710",padding:"2px 6px",borderRadius:3,border:"1px solid #5B5FC720"}}>{k==="anki"?"🃏":k==="video"?"📺":k==="practice"?"📝":"📖"} {v}</span>)}
+                  {res&&<div style={{display:"flex",flexWrap:"wrap",gap:4,marginTop:5}}>
+                    {Object.entries(res).filter(([,v])=>v!=="—").map(([k,v])=><span key={k} style={{fontSize:9,color:"#5B5FC7",background:"#5B5FC710",padding:"3px 8px",borderRadius:4,border:"1px solid #5B5FC720"}}>{k==="anki"?"🃏":k==="video"?"📺":k==="practice"?"📝":"📖"} {v}</span>)}
                   </div>}
                 </div>})}
               </div>}
@@ -465,7 +465,7 @@ export default function App(){
       {tab==="plan"&&<div>
         <Hd t="8-Week Study Plan" s="Mapped to AAMC Foundational Concepts · Tap to expand"/>
         <div style={{background:"linear-gradient(135deg,#862E9C12,#E8590C08)",borderRadius:10,padding:"11px 14px",marginBottom:14,border:"1px solid #862E9C20"}}>
-          <p style={{margin:0,fontSize:11,fontWeight:600,color:"#862E9C"}}>~6h/day · 6 days/week · Wks 1–4: P/S content (FC6→FC10) · Wks 4–8: Practice & AAMC FLs</p>
+          <p style={{margin:0,fontSize:11,fontWeight:600,color:"#862E9C"}}>~6h/day · 6 days/week · Wks 1–4: P/S content (FC6→FC10) + daily review · Wks 4–8: Practice, AAMC FLs & systematic review of covered topics</p>
           <p style={{margin:"2px 0 0",fontSize:10,color:t2}}>Every week's focus maps directly to AAMC Foundational Concepts so you cover the entire P/S outline systematically.</p>
         </div>
         {WK.map((w,wi)=>{const op=xWk===wi;const days=["Mon","Tue","Wed","Thu","Fri","Sat"];return<div key={wi} style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,marginBottom:8,overflow:"hidden"}}>
