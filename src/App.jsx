@@ -215,10 +215,10 @@ const F=`'Instrument Serif',Georgia,serif`,S=`'DM Sans','Helvetica Neue',sans-se
 const bg="#FAFAF8",cd="#FFF",bd="#E8E5E0",tx="#1A1A19",t2="#6B6966",ac="#5B5FC7";
 
 function Ct({v,s=""}){const[d,setD]=useState(0);useEffect(()=>{let x=0;const st=Math.max(1,Math.ceil(v/30)),id=setInterval(()=>{x+=st;if(x>=v){setD(v);clearInterval(id)}else setD(x)},22);return()=>clearInterval(id)},[v]);return<span>{d}{s}</span>}
-function Hd({t,s}){return<div style={{marginBottom:8,marginTop:14}}><h2 style={{fontFamily:F,fontSize:18,fontWeight:400,margin:0,fontStyle:"italic"}}>{t}</h2>{s&&<p style={{margin:"1px 0 0",fontSize:11,color:t2}}>{s}</p>}</div>}
-function Ck({d}){return<div style={{width:18,height:18,borderRadius:5,border:d?"none":`2px solid ${bd}`,background:d?"#0CA678":"transparent",display:"flex",alignItems:"center",justifyContent:"center",fontSize:10,color:"#fff",flexShrink:0}}>{d&&"✓"}</div>}
-function Bt({l,o}){return<button onClick={o} style={{width:24,height:24,borderRadius:5,border:`1px solid ${bd}`,background:"transparent",cursor:"pointer",fontSize:13,fontWeight:500,display:"flex",alignItems:"center",justifyContent:"center",color:t2,fontFamily:S}}>{l}</button>}
-function Tg({t,c}){return<span style={{fontSize:9,fontFamily:M,color:c||t2,background:(c||t2)+"10",padding:"2px 6px",borderRadius:3,whiteSpace:"nowrap"}}>{t}</span>}
+function Hd({t,s}){return<div style={{marginBottom:10,marginTop:18}}><h2 style={{fontFamily:F,fontSize:22,fontWeight:400,margin:0,fontStyle:"italic"}}>{t}</h2>{s&&<p style={{margin:"2px 0 0",fontSize:13,color:t2}}>{s}</p>}</div>}
+function Ck({d}){return<div style={{width:22,height:22,borderRadius:6,border:d?"none":`2px solid ${bd}`,background:d?"#0CA678":"transparent",display:"flex",alignItems:"center",justifyContent:"center",fontSize:12,color:"#fff",flexShrink:0}}>{d&&"✓"}</div>}
+function Bt({l,o}){return<button onClick={o} style={{width:28,height:28,borderRadius:6,border:`1px solid ${bd}`,background:"transparent",cursor:"pointer",fontSize:15,fontWeight:500,display:"flex",alignItems:"center",justifyContent:"center",color:t2,fontFamily:S}}>{l}</button>}
+function Tg({t,c}){return<span style={{fontSize:11,fontFamily:M,color:c||t2,background:(c||t2)+"10",padding:"3px 8px",borderRadius:4,whiteSpace:"nowrap"}}>{t}</span>}
 
 /* ═══ MAIN ═══ */
 export default function App(){
@@ -292,14 +292,14 @@ export default function App(){
       <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 
       {/* HEADER */}
-      <div style={{background:"linear-gradient(135deg,#1A1A19,#2D2B28)",padding:"28px 20px 20px",color:"#FAFAF8",position:"relative",overflow:"hidden"}}>
-        <div style={{position:"absolute",top:-60,right:-30,fontSize:180,opacity:0.04,fontFamily:F,fontStyle:"italic",pointerEvents:"none"}}>2026</div>
-        <p style={{margin:0,fontSize:10,textTransform:"uppercase",letterSpacing:2.5,opacity:0.5,fontWeight:600}}>Summer 2026</p>
-        <h1 style={{fontFamily:F,fontSize:30,fontWeight:400,margin:"3px 0 1px",fontStyle:"italic"}}>Jasper's MCAT Dashboard</h1>
-        <p style={{margin:0,fontSize:11,opacity:0.4}}>Built from the official AAMC Content Outline · {coveredCount}/{totalCats} categories covered · {sectionMastery.reduce((a,s)=>a+s.mastered,0)}/{sectionMastery.reduce((a,s)=>a+s.total,0)} topics mastered</p>
-        <div style={{display:"flex",gap:6,marginTop:12,flexWrap:"wrap"}}>
+      <div style={{background:"linear-gradient(135deg,#1A1A19,#2D2B28)",padding:"34px 28px 26px",color:"#FAFAF8",position:"relative",overflow:"hidden"}}>
+        <div style={{position:"absolute",top:-60,right:-30,fontSize:220,opacity:0.04,fontFamily:F,fontStyle:"italic",pointerEvents:"none"}}>2026</div>
+        <p style={{margin:0,fontSize:12,textTransform:"uppercase",letterSpacing:2.5,opacity:0.5,fontWeight:600}}>Summer 2026</p>
+        <h1 style={{fontFamily:F,fontSize:36,fontWeight:400,margin:"4px 0 2px",fontStyle:"italic"}}>Jasper's MCAT Dashboard</h1>
+        <p style={{margin:0,fontSize:13,opacity:0.4}}>Built from the official AAMC Content Outline · {coveredCount}/{totalCats} categories covered · {sectionMastery.reduce((a,s)=>a+s.mastered,0)}/{sectionMastery.reduce((a,s)=>a+s.total,0)} topics mastered</p>
+        <div style={{display:"flex",gap:8,marginTop:14,flexWrap:"wrap"}}>
           {[{l:"MCAT in",v:<Ct v={dtM}/>,u:" days",b:"#E03131"},{l:"Study",v:<Ct v={tS} s={`/${tT}h`}/>,u:"",b:ac},{l:"Progress",v:<Ct v={oP} s="%"/>,u:"",b:"#0CA678"},{l:"Streak",v:streak,u:"d",b:streak>0?"#0CA678":"#6B6966"}].map(p=>
-            <div key={p.l} style={{background:p.b,borderRadius:7,padding:"5px 11px",fontSize:11,fontWeight:600,display:"flex",gap:5,alignItems:"center"}}>
+            <div key={p.l} style={{background:p.b,borderRadius:8,padding:"7px 14px",fontSize:13,fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
               <span style={{opacity:0.7,fontWeight:400}}>{p.l}</span><span style={{fontFamily:M}}>{p.v}{p.u}</span>
             </div>
           )}
@@ -308,110 +308,110 @@ export default function App(){
 
       {/* TABS */}
       <div style={{display:"flex",borderBottom:`1px solid ${bd}`,background:cd,position:"sticky",top:0,zIndex:10,overflowX:"auto"}}>
-        {tabs.map(t=><button key={t.id} onClick={()=>setTab(t.id)} style={{flex:"1 0 auto",padding:"10px 5px",border:"none",background:"transparent",fontFamily:S,fontSize:10,fontWeight:tab===t.id?600:400,color:tab===t.id?ac:t2,cursor:"pointer",borderBottom:tab===t.id?`2px solid ${ac}`:"2px solid transparent",display:"flex",alignItems:"center",justifyContent:"center",gap:3,whiteSpace:"nowrap"}}><span style={{fontSize:11}}>{t.i}</span>{t.l}</button>)}
+        {tabs.map(t=><button key={t.id} onClick={()=>setTab(t.id)} style={{flex:"1 0 auto",padding:"12px 8px",border:"none",background:"transparent",fontFamily:S,fontSize:12,fontWeight:tab===t.id?600:400,color:tab===t.id?ac:t2,cursor:"pointer",borderBottom:tab===t.id?`2px solid ${ac}`:"2px solid transparent",display:"flex",alignItems:"center",justifyContent:"center",gap:4,whiteSpace:"nowrap"}}><span style={{fontSize:13}}>{t.i}</span>{t.l}</button>)}
       </div>
 
-      <div style={{padding:"16px 14px 60px",maxWidth:720,margin:"0 auto"}}>
+      <div style={{padding:"20px 20px 60px",maxWidth:960,margin:"0 auto"}}>
 
       {/* ═══ OVERVIEW ═══ */}
       {tab==="overview"&&<div style={{opacity:mt?1:0,transition:"all 0.4s"}}>
         {/* Mastery Rings */}
-        <div style={{background:"linear-gradient(135deg,#862E9C,#5B5FC7)",borderRadius:14,padding:"24px 20px",color:"#fff",marginBottom:16,position:"relative",overflow:"hidden"}}>
+        <div style={{background:"linear-gradient(135deg,#862E9C,#5B5FC7)",borderRadius:16,padding:"28px 24px",color:"#fff",marginBottom:20,position:"relative",overflow:"hidden"}}>
           <div style={{position:"absolute",inset:0,background:"radial-gradient(circle at 20% 80%,rgba(255,255,255,0.08),transparent 50%)"}}/>
-          <p style={{margin:0,fontSize:9,textTransform:"uppercase",letterSpacing:3,opacity:0.6}}>Topic Mastery × AAMC Outline</p>
-          <p style={{fontFamily:F,fontSize:20,fontStyle:"italic",margin:"4px 0 8px"}}>Your Mastery at a Glance</p>
-          <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:10}}>
+          <p style={{margin:0,fontSize:11,textTransform:"uppercase",letterSpacing:3,opacity:0.6}}>Topic Mastery × AAMC Outline</p>
+          <p style={{fontFamily:F,fontSize:24,fontStyle:"italic",margin:"5px 0 12px"}}>Your Mastery at a Glance</p>
+          <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12,marginBottom:14}}>
             {sectionMastery.map(sm=>{const mPct=sm.total?Math.round(sm.mastered/sm.total*100):0;const lPct=sm.total?Math.round(sm.learning/sm.total*100):0;
-              return<div key={sm.id} style={{background:"rgba(255,255,255,0.1)",borderRadius:8,padding:"12px",textAlign:"center"}}>
-                <div style={{width:64,height:64,borderRadius:"50%",margin:"0 auto 6px",position:"relative",background:`conic-gradient(#0CA678 0% ${mPct}%, #F59F00 ${mPct}% ${mPct+lPct}%, rgba(255,255,255,0.15) ${mPct+lPct}% 100%)`}}>
-                  <div style={{position:"absolute",inset:6,borderRadius:"50%",background:"#6B5FC7",display:"flex",alignItems:"center",justifyContent:"center"}}>
-                    <span style={{fontFamily:M,fontSize:14,fontWeight:600}}>{mPct}%</span>
+              return<div key={sm.id} style={{background:"rgba(255,255,255,0.1)",borderRadius:10,padding:"16px",textAlign:"center"}}>
+                <div style={{width:80,height:80,borderRadius:"50%",margin:"0 auto 8px",position:"relative",background:`conic-gradient(#0CA678 0% ${mPct}%, #F59F00 ${mPct}% ${mPct+lPct}%, rgba(255,255,255,0.15) ${mPct+lPct}% 100%)`}}>
+                  <div style={{position:"absolute",inset:7,borderRadius:"50%",background:"#6B5FC7",display:"flex",alignItems:"center",justifyContent:"center"}}>
+                    <span style={{fontFamily:M,fontSize:17,fontWeight:600}}>{mPct}%</span>
                   </div>
                 </div>
-                <p style={{margin:0,fontWeight:600,fontSize:11}}>{sm.name}</p>
-                <p style={{margin:"2px 0 0",fontSize:9,opacity:0.6}}>{sm.mastered} mastered · {sm.learning} learning · {sm.notStarted} new</p>
+                <p style={{margin:0,fontWeight:600,fontSize:14}}>{sm.name}</p>
+                <p style={{margin:"3px 0 0",fontSize:11,opacity:0.6}}>{sm.mastered} mastered · {sm.learning} learning · {sm.notStarted} new</p>
               </div>})}
           </div>
-          <p style={{margin:0,fontSize:10,opacity:0.6}}>Strategy: ~50% time on P/S + CARS (uncovered). ~25% practice & FLs. ~25% review of covered topics (Orgo, Bio, Gen Chem, Physics).</p>
+          <p style={{margin:0,fontSize:12,opacity:0.6}}>Strategy: ~50% time on P/S + CARS (uncovered). ~25% practice & FLs. ~25% review of covered topics (Orgo, Bio, Gen Chem, Physics).</p>
         </div>
 
         {/* Stats Row */}
-        <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:8,marginBottom:16}}>
-          <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"14px 10px",textAlign:"center"}}>
-            <p style={{margin:0,fontSize:10,textTransform:"uppercase",letterSpacing:1.5,color:t2}}>MCAT in</p>
-            <p style={{fontFamily:M,fontSize:28,fontWeight:600,margin:"2px 0",color:"#E03131"}}><Ct v={dtM}/></p>
-            <p style={{margin:0,fontSize:9,color:t2}}>days · Jun 26</p>
+        <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:12,marginBottom:20}}>
+          <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"18px 14px",textAlign:"center"}}>
+            <p style={{margin:0,fontSize:12,textTransform:"uppercase",letterSpacing:1.5,color:t2}}>MCAT in</p>
+            <p style={{fontFamily:M,fontSize:36,fontWeight:600,margin:"4px 0",color:"#E03131"}}><Ct v={dtM}/></p>
+            <p style={{margin:0,fontSize:11,color:t2}}>days · Jun 26</p>
           </div>
-          <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"14px 10px",textAlign:"center"}}>
-            <p style={{margin:0,fontSize:10,textTransform:"uppercase",letterSpacing:1.5,color:t2}}>Study Hours</p>
-            <p style={{fontFamily:M,fontSize:28,fontWeight:600,margin:"2px 0",color:ac}}><Ct v={tS}/></p>
-            <p style={{margin:0,fontSize:9,color:t2}}>of {tT}h target</p>
+          <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"18px 14px",textAlign:"center"}}>
+            <p style={{margin:0,fontSize:12,textTransform:"uppercase",letterSpacing:1.5,color:t2}}>Study Hours</p>
+            <p style={{fontFamily:M,fontSize:36,fontWeight:600,margin:"4px 0",color:ac}}><Ct v={tS}/></p>
+            <p style={{margin:0,fontSize:11,color:t2}}>of {tT}h target</p>
           </div>
-          <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"14px 10px",textAlign:"center"}}>
-            <p style={{margin:0,fontSize:10,textTransform:"uppercase",letterSpacing:1.5,color:t2}}>Streak</p>
-            <p style={{fontFamily:M,fontSize:28,fontWeight:600,margin:"2px 0",color:streak>0?"#0CA678":t2}}>{streak}</p>
-            <p style={{margin:0,fontSize:9,color:t2}}>{streak===1?"day":"days"} in a row</p>
+          <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"18px 14px",textAlign:"center"}}>
+            <p style={{margin:0,fontSize:12,textTransform:"uppercase",letterSpacing:1.5,color:t2}}>Streak</p>
+            <p style={{fontFamily:M,fontSize:36,fontWeight:600,margin:"4px 0",color:streak>0?"#0CA678":t2}}>{streak}</p>
+            <p style={{margin:0,fontSize:11,color:t2}}>{streak===1?"day":"days"} in a row</p>
           </div>
         </div>
 
         {/* Today's Focus */}
         {todayFocus.length>0&&<>
           <Hd t="Today's Focus" s="Based on your phase, gaps & scores"/>
-          <div style={{background:cd,borderRadius:10,border:`2px solid ${ac}20`,marginBottom:16,overflow:"hidden"}}>
-            {todayFocus.map((item,i)=><div key={i} style={{padding:"10px 14px",borderBottom:i<todayFocus.length-1?`1px solid ${bd}`:"none",display:"flex",gap:8,alignItems:"flex-start"}}>
-              <div style={{width:4,height:4,borderRadius:2,background:item.color,marginTop:6,flexShrink:0}}/>
-              <div><p style={{margin:0,fontSize:11,fontWeight:600,color:item.color}}>{item.label}: {item.value}</p><p style={{margin:"1px 0 0",fontSize:10,color:t2}}>{item.detail}</p></div>
+          <div style={{background:cd,borderRadius:12,border:`2px solid ${ac}20`,marginBottom:20,overflow:"hidden"}}>
+            {todayFocus.map((item,i)=><div key={i} style={{padding:"14px 18px",borderBottom:i<todayFocus.length-1?`1px solid ${bd}`:"none",display:"flex",gap:10,alignItems:"flex-start"}}>
+              <div style={{width:5,height:5,borderRadius:3,background:item.color,marginTop:7,flexShrink:0}}/>
+              <div><p style={{margin:0,fontSize:14,fontWeight:600,color:item.color}}>{item.label}: {item.value}</p><p style={{margin:"2px 0 0",fontSize:12,color:t2}}>{item.detail}</p></div>
             </div>)}
           </div>
         </>}
 
         {/* Priority Gaps */}
         <Hd t="Priority Gaps" s="Uncovered categories sorted by exam weight"/>
-        <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,overflow:"hidden",marginBottom:16}}>
-          {allCats.filter(c=>catStatus[c.id]==="new"||catStatus[c.id]==="progress").slice(0,6).map((cat,i,arr)=>{const st=catStatus[cat.id];return<div key={cat.id} style={{padding:"9px 14px",borderBottom:i<arr.length-1?`1px solid ${bd}`:"none",display:"flex",alignItems:"center",gap:8}}>
-            <span style={{fontFamily:M,fontSize:10,fontWeight:600,color:statusColors[st],width:28}}>{cat.id}</span>
-            <span style={{fontSize:11,flex:1}}>{cat.name}</span>
-            <span style={{fontSize:8,fontWeight:700,letterSpacing:1,color:statusColors[st],background:statusColors[st]+"10",padding:"1px 5px",borderRadius:3}}>{statusLabels[st]}</span>
-            <span style={{fontSize:9,fontFamily:M,color:t2}}>{catMastery[cat.id].mastered}/{catMastery[cat.id].total}</span>
+        <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,overflow:"hidden",marginBottom:20}}>
+          {allCats.filter(c=>catStatus[c.id]==="new"||catStatus[c.id]==="progress").slice(0,6).map((cat,i,arr)=>{const st=catStatus[cat.id];return<div key={cat.id} style={{padding:"12px 18px",borderBottom:i<arr.length-1?`1px solid ${bd}`:"none",display:"flex",alignItems:"center",gap:10}}>
+            <span style={{fontFamily:M,fontSize:13,fontWeight:600,color:statusColors[st],width:32}}>{cat.id}</span>
+            <span style={{fontSize:14,flex:1}}>{cat.name}</span>
+            <span style={{fontSize:10,fontWeight:700,letterSpacing:1,color:statusColors[st],background:statusColors[st]+"10",padding:"2px 7px",borderRadius:4}}>{statusLabels[st]}</span>
+            <span style={{fontSize:11,fontFamily:M,color:t2}}>{catMastery[cat.id].mastered}/{catMastery[cat.id].total}</span>
           </div>})}
-          {allCats.filter(c=>catStatus[c.id]==="new"||catStatus[c.id]==="progress").length===0&&<div style={{padding:"16px",textAlign:"center"}}><p style={{margin:0,fontSize:11,color:t2}}>All categories have progress — keep it up!</p></div>}
+          {allCats.filter(c=>catStatus[c.id]==="new"||catStatus[c.id]==="progress").length===0&&<div style={{padding:"20px",textAlign:"center"}}><p style={{margin:0,fontSize:13,color:t2}}>All categories have progress — keep it up!</p></div>}
         </div>
 
         {/* Study Velocity */}
         {dailyLog.length>0&&<>
           <Hd t="Last 7 Days" s={`${last7.reduce((a,d)=>a+d.hours,0)}h total`}/>
-          <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"14px",marginBottom:16}}>
-            <div style={{display:"flex",alignItems:"flex-end",gap:4,height:50}}>
-              {last7.map((d,i)=>{const maxH=Math.max(...last7.map(x=>x.hours),1);return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:2}}>
-                {d.hours>0&&<span style={{fontSize:8,fontFamily:M,color:t2}}>{d.hours}h</span>}
-                <div style={{width:"100%",height:`${Math.max(2,d.hours/maxH*40)}px`,background:d.hours>0?ac:"#EDEBE8",borderRadius:2}}/>
-                <span style={{fontSize:7,color:t2}}>{new Date(d.date+"T00:00:00").toLocaleDateString("en-US",{weekday:"short"}).slice(0,2)}</span>
+          <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"18px",marginBottom:20}}>
+            <div style={{display:"flex",alignItems:"flex-end",gap:6,height:70}}>
+              {last7.map((d,i)=>{const maxH=Math.max(...last7.map(x=>x.hours),1);return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:3}}>
+                {d.hours>0&&<span style={{fontSize:10,fontFamily:M,color:t2}}>{d.hours}h</span>}
+                <div style={{width:"100%",height:`${Math.max(3,d.hours/maxH*55)}px`,background:d.hours>0?ac:"#EDEBE8",borderRadius:3}}/>
+                <span style={{fontSize:9,color:t2}}>{new Date(d.date+"T00:00:00").toLocaleDateString("en-US",{weekday:"short"}).slice(0,2)}</span>
               </div>})}
             </div>
           </div>
         </>}
 
         <Hd t="Finals" s="Apr 16–24"/>
-        <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,overflow:"hidden",marginBottom:16}}>
-          {fins.map((f,i)=><div key={i} onClick={()=>setFins(p=>p.map((x,j)=>j===i?{...x,done:!x.done}:x))} style={{display:"flex",alignItems:"center",gap:10,padding:"11px 14px",borderBottom:i<fins.length-1?`1px solid ${bd}`:"none",cursor:"pointer"}} onMouseEnter={e=>e.currentTarget.style.background="#F8F7F5"} onMouseLeave={e=>e.currentTarget.style.background="transparent"}>
-            <Ck d={f.done}/><p style={{margin:0,fontSize:12,fontWeight:500,textDecoration:f.done?"line-through":"none",opacity:f.done?0.4:1,flex:1}}>{f.n}</p><span style={{fontSize:10,color:t2,fontFamily:M}}>{fm(f.d)} · {f.t}</span>
+        <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,overflow:"hidden",marginBottom:20}}>
+          {fins.map((f,i)=><div key={i} onClick={()=>setFins(p=>p.map((x,j)=>j===i?{...x,done:!x.done}:x))} style={{display:"flex",alignItems:"center",gap:12,padding:"14px 18px",borderBottom:i<fins.length-1?`1px solid ${bd}`:"none",cursor:"pointer"}} onMouseEnter={e=>e.currentTarget.style.background="#F8F7F5"} onMouseLeave={e=>e.currentTarget.style.background="transparent"}>
+            <Ck d={f.done}/><p style={{margin:0,fontSize:14,fontWeight:500,textDecoration:f.done?"line-through":"none",opacity:f.done?0.4:1,flex:1}}>{f.n}</p><span style={{fontSize:12,color:t2,fontFamily:M}}>{fm(f.d)} · {f.t}</span>
           </div>)}
         </div>
 
         <Hd t="The Summer" s="Full arc"/>
-        <div style={{display:"flex",flexDirection:"column",gap:4}}>
-          {PHASES.map(p=>{const now=T>=p.s&&T<=p.f,past=T>p.f;return<div key={p.id} style={{background:cd,borderRadius:8,border:now?`2px solid ${p.c}`:`1px solid ${bd}`,padding:"9px 12px",display:"flex",alignItems:"center",gap:10,opacity:past?0.4:1,position:"relative"}}>
-            {now&&<div style={{position:"absolute",top:5,right:8,fontSize:8,fontWeight:700,textTransform:"uppercase",letterSpacing:1.5,color:p.c}}>NOW</div>}
-            <span style={{fontSize:16}}>{p.e}</span><div style={{flex:1}}><p style={{margin:0,fontWeight:600,fontSize:11}}>{p.l}</p><p style={{margin:"1px 0 0",fontSize:10,color:t2}}>{p.d}</p></div>
-            <span style={{fontSize:9,fontFamily:M,color:t2,whiteSpace:"nowrap"}}>{fm(p.s)}–{fm(p.f)}</span></div>})}
+        <div style={{display:"flex",flexDirection:"column",gap:6}}>
+          {PHASES.map(p=>{const now=T>=p.s&&T<=p.f,past=T>p.f;return<div key={p.id} style={{background:cd,borderRadius:10,border:now?`2px solid ${p.c}`:`1px solid ${bd}`,padding:"12px 16px",display:"flex",alignItems:"center",gap:12,opacity:past?0.4:1,position:"relative"}}>
+            {now&&<div style={{position:"absolute",top:6,right:10,fontSize:10,fontWeight:700,textTransform:"uppercase",letterSpacing:1.5,color:p.c}}>NOW</div>}
+            <span style={{fontSize:20}}>{p.e}</span><div style={{flex:1}}><p style={{margin:0,fontWeight:600,fontSize:14}}>{p.l}</p><p style={{margin:"2px 0 0",fontSize:12,color:t2}}>{p.d}</p></div>
+            <span style={{fontSize:11,fontFamily:M,color:t2,whiteSpace:"nowrap"}}>{fm(p.s)}–{fm(p.f)}</span></div>})}
         </div>
 
         <Hd t="BCCRH Research" s="~12h"/>
-        <div style={{background:cd,borderRadius:10,border:"1px solid #1971C225",overflow:"hidden"}}>
-          {RESEARCH.ts.map((t,i)=><div key={i} style={{display:"flex",alignItems:"center",padding:"8px 14px",borderBottom:i<RESEARCH.ts.length-1?`1px solid ${bd}`:"none",gap:8}}>
-            <p style={{margin:0,fontSize:11,flex:1,color:t2}}>{t.n}</p>
-            <span style={{fontFamily:M,fontSize:10,color:t2,width:36,textAlign:"right"}}>{rH[i]}/{t.t}h</span>
-            <div style={{display:"flex",gap:2}}><Bt l="−" o={()=>setRH(p=>p.map((h,j)=>j===i?Math.max(0,h-1):h))}/><Bt l="+" o={()=>setRH(p=>p.map((h,j)=>j===i?h+1:h))}/></div>
+        <div style={{background:cd,borderRadius:12,border:"1px solid #1971C225",overflow:"hidden"}}>
+          {RESEARCH.ts.map((t,i)=><div key={i} style={{display:"flex",alignItems:"center",padding:"12px 18px",borderBottom:i<RESEARCH.ts.length-1?`1px solid ${bd}`:"none",gap:10}}>
+            <p style={{margin:0,fontSize:14,flex:1,color:t2}}>{t.n}</p>
+            <span style={{fontFamily:M,fontSize:12,color:t2,width:42,textAlign:"right"}}>{rH[i]}/{t.t}h</span>
+            <div style={{display:"flex",gap:3}}><Bt l="−" o={()=>setRH(p=>p.map((h,j)=>j===i?Math.max(0,h-1):h))}/><Bt l="+" o={()=>setRH(p=>p.map((h,j)=>j===i?h+1:h))}/></div>
           </div>)}
         </div>
       </div>}
@@ -464,35 +464,35 @@ export default function App(){
       {/* ═══ WEEKLY PLAN ═══ */}
       {tab==="plan"&&<div>
         <Hd t="8-Week Study Plan" s="Mapped to AAMC Foundational Concepts · Tap to expand"/>
-        <div style={{background:"linear-gradient(135deg,#862E9C12,#E8590C08)",borderRadius:10,padding:"11px 14px",marginBottom:14,border:"1px solid #862E9C20"}}>
-          <p style={{margin:0,fontSize:11,fontWeight:600,color:"#862E9C"}}>~8h/day · 6 days/week · Wks 1–4: P/S content (FC6→FC10) + daily review · Wks 4–8: Practice, AAMC FLs & systematic review of covered topics</p>
-          <p style={{margin:"2px 0 0",fontSize:10,color:t2}}>Every week's focus maps directly to AAMC Foundational Concepts so you cover the entire P/S outline systematically.</p>
+        <div style={{background:"linear-gradient(135deg,#862E9C12,#E8590C08)",borderRadius:12,padding:"14px 18px",marginBottom:18,border:"1px solid #862E9C20"}}>
+          <p style={{margin:0,fontSize:14,fontWeight:600,color:"#862E9C"}}>~8h/day · 6 days/week · Wks 1–4: P/S content (FC6→FC10) + daily review · Wks 4–8: Practice, AAMC FLs & systematic review of covered topics</p>
+          <p style={{margin:"3px 0 0",fontSize:12,color:t2}}>Every week's focus maps directly to AAMC Foundational Concepts so you cover the entire P/S outline systematically.</p>
         </div>
-        {WK.map((w,wi)=>{const op=xWk===wi;const days=["Mon","Tue","Wed","Thu","Fri","Sat"];return<div key={wi} style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,marginBottom:8,overflow:"hidden"}}>
-          <div onClick={()=>setXWk(op?null:wi)} style={{padding:"12px 14px",cursor:"pointer",display:"flex",alignItems:"center",gap:10}}
+        {WK.map((w,wi)=>{const op=xWk===wi;const days=["Mon","Tue","Wed","Thu","Fri","Sat"];return<div key={wi} style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,marginBottom:10,overflow:"hidden"}}>
+          <div onClick={()=>setXWk(op?null:wi)} style={{padding:"14px 18px",cursor:"pointer",display:"flex",alignItems:"center",gap:12}}
             onMouseEnter={e=>e.currentTarget.style.background="#F8F7F5"} onMouseLeave={e=>e.currentTarget.style.background="transparent"}>
-            <div style={{width:28,height:28,borderRadius:6,background:w.c+"15",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:M,fontSize:11,fontWeight:600,color:w.c,flexShrink:0}}>W{w.w}</div>
-            <div style={{flex:1}}><p style={{margin:0,fontSize:12,fontWeight:600}}>{w.fo}</p><p style={{margin:"1px 0 0",fontSize:10,color:t2}}>{w.dt} · {w.ph}</p></div>
-            <span style={{fontSize:14,color:t2,transition:"transform 0.2s",transform:op?"rotate(180deg)":"none"}}>▾</span>
+            <div style={{width:36,height:36,borderRadius:8,background:w.c+"15",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:M,fontSize:13,fontWeight:600,color:w.c,flexShrink:0}}>W{w.w}</div>
+            <div style={{flex:1}}><p style={{margin:0,fontSize:15,fontWeight:600}}>{w.fo}</p><p style={{margin:"2px 0 0",fontSize:12,color:t2}}>{w.dt} · {w.ph}</p></div>
+            <span style={{fontSize:16,color:t2,transition:"transform 0.2s",transform:op?"rotate(180deg)":"none"}}>▾</span>
           </div>
-          {op&&<div style={{borderTop:`1px solid ${bd}`,padding:"12px 14px"}}>
-            <p style={{margin:"0 0 8px",fontSize:10,fontWeight:600,color:t2,textTransform:"uppercase",letterSpacing:1}}>Daily Blocks</p>
-            {w.bk.map((d,di)=><div key={di} style={{display:"flex",gap:8,marginBottom:6,alignItems:"flex-start"}}>
-              <span style={{fontFamily:M,fontSize:9,color:cc[d.x]||t2,background:(cc[d.x]||t2)+"12",padding:"3px 6px",borderRadius:4,whiteSpace:"nowrap",flexShrink:0,marginTop:1}}>{d.t}</span>
-              <p style={{margin:0,fontSize:11,color:tx}}>{d.d}</p>
+          {op&&<div style={{borderTop:`1px solid ${bd}`,padding:"16px 18px"}}>
+            <p style={{margin:"0 0 10px",fontSize:12,fontWeight:600,color:t2,textTransform:"uppercase",letterSpacing:1}}>Daily Blocks</p>
+            {w.bk.map((d,di)=><div key={di} style={{display:"flex",gap:10,marginBottom:8,alignItems:"flex-start"}}>
+              <span style={{fontFamily:M,fontSize:11,color:cc[d.x]||t2,background:(cc[d.x]||t2)+"12",padding:"4px 8px",borderRadius:5,whiteSpace:"nowrap",flexShrink:0,marginTop:1}}>{d.t}</span>
+              <p style={{margin:0,fontSize:13,color:tx}}>{d.d}</p>
             </div>)}
-            <p style={{margin:"10px 0 6px",fontSize:10,fontWeight:600,color:t2,textTransform:"uppercase",letterSpacing:1}}>Day-by-Day</p>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(6,1fr)",gap:4}}>
-              {days.map((day,di)=><div key={di} style={{background:di===5?w.c+"08":bg,borderRadius:6,padding:"6px 4px",textAlign:"center",border:`1px solid ${di===5?w.c+"20":bd}`}}>
-                <p style={{margin:0,fontSize:9,fontWeight:600,color:di===5?w.c:t2}}>{day}</p>
-                {w.bk.filter(b=>!b.t.startsWith("Jun")&&!b.t.startsWith("REST")).map((b,bi)=><div key={bi} style={{marginTop:3,background:cc[b.x]?cc[b.x]+"10":"transparent",borderRadius:3,padding:"2px 3px"}}>
-                  <span style={{fontSize:7,fontFamily:M,color:cc[b.x]||t2}}>{b.t.split(" ")[0]}</span>
+            <p style={{margin:"12px 0 8px",fontSize:12,fontWeight:600,color:t2,textTransform:"uppercase",letterSpacing:1}}>Day-by-Day</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(6,1fr)",gap:6}}>
+              {days.map((day,di)=><div key={di} style={{background:di===5?w.c+"08":bg,borderRadius:7,padding:"8px 5px",textAlign:"center",border:`1px solid ${di===5?w.c+"20":bd}`}}>
+                <p style={{margin:0,fontSize:11,fontWeight:600,color:di===5?w.c:t2}}>{day}</p>
+                {w.bk.filter(b=>!b.t.startsWith("Jun")&&!b.t.startsWith("REST")).map((b,bi)=><div key={bi} style={{marginTop:4,background:cc[b.x]?cc[b.x]+"10":"transparent",borderRadius:4,padding:"3px 4px"}}>
+                  <span style={{fontSize:9,fontFamily:M,color:cc[b.x]||t2}}>{b.t.split(" ")[0]}</span>
                 </div>)}
-                {di===5&&<div style={{marginTop:3}}><span style={{fontSize:7,fontWeight:600,color:w.c}}>FL / Review</span></div>}
+                {di===5&&<div style={{marginTop:4}}><span style={{fontSize:9,fontWeight:600,color:w.c}}>FL / Review</span></div>}
               </div>)}
             </div>
-            <div style={{marginTop:10,padding:"8px 12px",background:w.c+"08",borderRadius:7,border:`1px solid ${w.c}18`}}>
-              <p style={{margin:0,fontSize:10,fontWeight:600,color:w.c}}>🎯 {w.ml}</p>
+            <div style={{marginTop:12,padding:"10px 14px",background:w.c+"08",borderRadius:8,border:`1px solid ${w.c}18`}}>
+              <p style={{margin:0,fontSize:13,fontWeight:600,color:w.c}}>🎯 {w.ml}</p>
             </div>
           </div>}
         </div>})}
@@ -502,63 +502,63 @@ export default function App(){
       {tab==="tracker"&&<div>
         {/* Daily Log */}
         <Hd t="Daily Study Log" s="Log your hours each day"/>
-        <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"12px 14px",marginBottom:14}}>
-          <div style={{display:"flex",gap:6,flexWrap:"wrap",alignItems:"center",marginBottom:8}}>
-            <input type="date" value={logDraft.date} onChange={e=>setLogDraft(p=>({...p,date:e.target.value}))} style={{border:`1px solid ${bd}`,borderRadius:5,padding:"5px 8px",fontSize:11,fontFamily:M,background:bg,color:tx,outline:"none"}}/>
-            <input type="number" min="0" max="16" step="0.5" placeholder="Hours" value={logDraft.hours} onChange={e=>setLogDraft(p=>({...p,hours:e.target.value}))} style={{width:60,border:`1px solid ${bd}`,borderRadius:5,padding:"5px 8px",fontSize:11,fontFamily:M,background:bg,color:tx,outline:"none",textAlign:"center"}}/>
-            {["ps","cars","bb","cp"].map(s=><span key={s} onClick={()=>toggleLogSection(s)} style={{fontSize:9,fontFamily:M,padding:"3px 7px",borderRadius:4,cursor:"pointer",border:`1px solid ${logDraft.sections.includes(s)?scC[s]:bd}`,background:logDraft.sections.includes(s)?scC[s]+"15":"transparent",color:logDraft.sections.includes(s)?scC[s]:t2}}>{scN[s]}</span>)}
+        <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"16px 18px",marginBottom:18}}>
+          <div style={{display:"flex",gap:8,flexWrap:"wrap",alignItems:"center",marginBottom:10}}>
+            <input type="date" value={logDraft.date} onChange={e=>setLogDraft(p=>({...p,date:e.target.value}))} style={{border:`1px solid ${bd}`,borderRadius:6,padding:"7px 10px",fontSize:13,fontFamily:M,background:bg,color:tx,outline:"none"}}/>
+            <input type="number" min="0" max="16" step="0.5" placeholder="Hours" value={logDraft.hours} onChange={e=>setLogDraft(p=>({...p,hours:e.target.value}))} style={{width:70,border:`1px solid ${bd}`,borderRadius:6,padding:"7px 10px",fontSize:13,fontFamily:M,background:bg,color:tx,outline:"none",textAlign:"center"}}/>
+            {["ps","cars","bb","cp"].map(s=><span key={s} onClick={()=>toggleLogSection(s)} style={{fontSize:11,fontFamily:M,padding:"5px 10px",borderRadius:5,cursor:"pointer",border:`1px solid ${logDraft.sections.includes(s)?scC[s]:bd}`,background:logDraft.sections.includes(s)?scC[s]+"15":"transparent",color:logDraft.sections.includes(s)?scC[s]:t2}}>{scN[s]}</span>)}
           </div>
-          <div style={{display:"flex",gap:6,alignItems:"center"}}>
-            <input type="text" placeholder="Note (optional)" value={logDraft.note} onChange={e=>setLogDraft(p=>({...p,note:e.target.value}))} style={{flex:1,border:`1px solid ${bd}`,borderRadius:5,padding:"5px 8px",fontSize:11,fontFamily:S,background:bg,color:tx,outline:"none"}}/>
-            <button onClick={addLogEntry} style={{background:ac,color:"#fff",border:"none",borderRadius:5,padding:"5px 14px",fontSize:11,fontWeight:600,cursor:"pointer",fontFamily:S}}>Log</button>
+          <div style={{display:"flex",gap:8,alignItems:"center"}}>
+            <input type="text" placeholder="Note (optional)" value={logDraft.note} onChange={e=>setLogDraft(p=>({...p,note:e.target.value}))} style={{flex:1,border:`1px solid ${bd}`,borderRadius:6,padding:"7px 10px",fontSize:13,fontFamily:S,background:bg,color:tx,outline:"none"}}/>
+            <button onClick={addLogEntry} style={{background:ac,color:"#fff",border:"none",borderRadius:6,padding:"7px 18px",fontSize:13,fontWeight:600,cursor:"pointer",fontFamily:S}}>Log</button>
           </div>
         </div>
 
         {/* Last 7 Days Mini Chart */}
-        {dailyLog.length>0&&<div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"12px 14px",marginBottom:14}}>
-          <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:8}}>
-            <span style={{fontSize:11,fontWeight:600}}>Last 7 Days</span>
-            <span style={{fontSize:10,fontFamily:M,color:ac}}>{last7.reduce((a,d)=>a+d.hours,0)}h total</span>
+        {dailyLog.length>0&&<div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"16px 18px",marginBottom:18}}>
+          <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
+            <span style={{fontSize:14,fontWeight:600}}>Last 7 Days</span>
+            <span style={{fontSize:12,fontFamily:M,color:ac}}>{last7.reduce((a,d)=>a+d.hours,0)}h total</span>
           </div>
-          <div style={{display:"flex",alignItems:"flex-end",gap:4,height:40}}>
-            {last7.map((d,i)=>{const maxH=Math.max(...last7.map(x=>x.hours),1);return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:2}}>
-              {d.hours>0&&<span style={{fontSize:7,fontFamily:M,color:t2}}>{d.hours}</span>}
-              <div style={{width:"100%",height:`${Math.max(2,d.hours/maxH*32)}px`,background:d.hours>0?ac:"#EDEBE8",borderRadius:2}}/>
-              <span style={{fontSize:7,color:t2}}>{new Date(d.date+"T00:00:00").toLocaleDateString("en-US",{weekday:"short"}).slice(0,2)}</span>
+          <div style={{display:"flex",alignItems:"flex-end",gap:6,height:55}}>
+            {last7.map((d,i)=>{const maxH=Math.max(...last7.map(x=>x.hours),1);return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:3}}>
+              {d.hours>0&&<span style={{fontSize:9,fontFamily:M,color:t2}}>{d.hours}</span>}
+              <div style={{width:"100%",height:`${Math.max(3,d.hours/maxH*45)}px`,background:d.hours>0?ac:"#EDEBE8",borderRadius:3}}/>
+              <span style={{fontSize:9,color:t2}}>{new Date(d.date+"T00:00:00").toLocaleDateString("en-US",{weekday:"short"}).slice(0,2)}</span>
             </div>})}
           </div>
         </div>}
 
         {/* Recent Entries */}
-        {dailyLog.length>0&&<div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,overflow:"hidden",marginBottom:14}}>
-          {[...dailyLog].reverse().slice(0,5).map((e,i,arr)=><div key={i} style={{padding:"8px 14px",borderBottom:i<arr.length-1?`1px solid ${bd}`:"none",display:"flex",alignItems:"center",gap:8}}>
-            <span style={{fontSize:10,fontFamily:M,color:t2,width:55,flexShrink:0}}>{fm(e.date)}</span>
-            <span style={{fontSize:11,fontWeight:600,fontFamily:M,color:ac,width:30}}>{e.hours}h</span>
-            <div style={{display:"flex",gap:3,flex:1}}>{e.sections.map(s=><Tg key={s} t={scN[s]} c={scC[s]}/>)}</div>
-            {e.note&&<span style={{fontSize:9,color:t2,maxWidth:120,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{e.note}</span>}
+        {dailyLog.length>0&&<div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,overflow:"hidden",marginBottom:18}}>
+          {[...dailyLog].reverse().slice(0,5).map((e,i,arr)=><div key={i} style={{padding:"11px 18px",borderBottom:i<arr.length-1?`1px solid ${bd}`:"none",display:"flex",alignItems:"center",gap:10}}>
+            <span style={{fontSize:12,fontFamily:M,color:t2,width:65,flexShrink:0}}>{fm(e.date)}</span>
+            <span style={{fontSize:13,fontWeight:600,fontFamily:M,color:ac,width:36}}>{e.hours}h</span>
+            <div style={{display:"flex",gap:4,flex:1}}>{e.sections.map(s=><Tg key={s} t={scN[s]} c={scC[s]}/>)}</div>
+            {e.note&&<span style={{fontSize:11,color:t2,maxWidth:160,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{e.note}</span>}
           </div>)}
         </div>}
 
         {/* Study Hours */}
         <Hd t="Study Hours" s="Priority sections highlighted"/>
         {cats.map((sec,si)=>{const sH=sec.ts.reduce((a,t)=>a+t.h,0),sT=sec.ts.reduce((a,t)=>a+t.t,0),sP=sT?Math.round(sH/sT*100):0;
-        return<div key={si} style={{background:cd,borderRadius:10,border:sec.pri?`2px solid ${sec.c}25`:`1px solid ${bd}`,marginBottom:10,overflow:"hidden"}}>
-          <div style={{padding:"10px 14px",display:"flex",alignItems:"center",justifyContent:"space-between",borderBottom:`1px solid ${bd}`,background:sec.pri?sec.c+"05":"transparent"}}>
-            <div style={{display:"flex",alignItems:"center",gap:6,flexWrap:"wrap"}}>
-              <div style={{width:8,height:8,borderRadius:2,background:sec.c}}/><span style={{fontWeight:600,fontSize:12}}>{sec.s}</span>
-              {sec.pri&&<span style={{fontSize:8,fontWeight:700,letterSpacing:1,color:sec.c,background:sec.c+"12",padding:"1px 5px",borderRadius:3}}>FOCUS</span>}
-              <span style={{fontSize:9,color:t2}}>{sec.tag}</span>
+        return<div key={si} style={{background:cd,borderRadius:12,border:sec.pri?`2px solid ${sec.c}25`:`1px solid ${bd}`,marginBottom:12,overflow:"hidden"}}>
+          <div style={{padding:"13px 18px",display:"flex",alignItems:"center",justifyContent:"space-between",borderBottom:`1px solid ${bd}`,background:sec.pri?sec.c+"05":"transparent"}}>
+            <div style={{display:"flex",alignItems:"center",gap:8,flexWrap:"wrap"}}>
+              <div style={{width:10,height:10,borderRadius:3,background:sec.c}}/><span style={{fontWeight:600,fontSize:15}}>{sec.s}</span>
+              {sec.pri&&<span style={{fontSize:10,fontWeight:700,letterSpacing:1,color:sec.c,background:sec.c+"12",padding:"2px 7px",borderRadius:4}}>FOCUS</span>}
+              <span style={{fontSize:11,color:t2}}>{sec.tag}</span>
             </div>
-            <div style={{display:"flex",alignItems:"center",gap:6}}>
-              <span style={{fontSize:10,fontFamily:M,color:t2}}>{sH}/{sT}h</span>
-              <div style={{width:40,height:3,background:"#EDEBE8",borderRadius:100,overflow:"hidden"}}><div style={{width:`${sP}%`,height:"100%",background:sec.c,borderRadius:100}}/></div>
+            <div style={{display:"flex",alignItems:"center",gap:8}}>
+              <span style={{fontSize:12,fontFamily:M,color:t2}}>{sH}/{sT}h</span>
+              <div style={{width:50,height:4,background:"#EDEBE8",borderRadius:100,overflow:"hidden"}}><div style={{width:`${sP}%`,height:"100%",background:sec.c,borderRadius:100}}/></div>
             </div>
           </div>
-          {sec.ts.map((t,ti)=>{const pct=t.t?Math.min(100,Math.round(t.h/t.t*100)):0;return<div key={ti} style={{display:"flex",alignItems:"center",padding:"7px 14px",borderBottom:ti<sec.ts.length-1?`1px solid ${bd}`:"none",gap:8}}>
-            <p style={{margin:0,fontSize:11,flex:1,color:t2}}>{t.n}</p>
-            <div style={{width:40,height:3,background:"#EDEBE8",borderRadius:100,overflow:"hidden"}}><div style={{width:`${pct}%`,height:"100%",background:sec.c,borderRadius:100}}/></div>
-            <span style={{fontFamily:M,fontSize:10,color:t2,width:40,textAlign:"right"}}>{t.h}/{t.t}h</span>
-            <div style={{display:"flex",gap:2}}><Bt l="−" o={()=>addH(si,ti,-1)}/><Bt l="+" o={()=>addH(si,ti,1)}/></div>
+          {sec.ts.map((t,ti)=>{const pct=t.t?Math.min(100,Math.round(t.h/t.t*100)):0;return<div key={ti} style={{display:"flex",alignItems:"center",padding:"10px 18px",borderBottom:ti<sec.ts.length-1?`1px solid ${bd}`:"none",gap:10}}>
+            <p style={{margin:0,fontSize:13,flex:1,color:t2}}>{t.n}</p>
+            <div style={{width:50,height:4,background:"#EDEBE8",borderRadius:100,overflow:"hidden"}}><div style={{width:`${pct}%`,height:"100%",background:sec.c,borderRadius:100}}/></div>
+            <span style={{fontFamily:M,fontSize:12,color:t2,width:48,textAlign:"right"}}>{t.h}/{t.t}h</span>
+            <div style={{display:"flex",gap:3}}><Bt l="−" o={()=>addH(si,ti,-1)}/><Bt l="+" o={()=>addH(si,ti,1)}/></div>
           </div>})}
         </div>})}
       </div>}
@@ -566,16 +566,16 @@ export default function App(){
       {/* ═══ RESOURCES ═══ */}
       {tab==="resources"&&<div>
         <Hd t="Resource Map" s="Organized by study phase"/>
-        {RES.map((cat,ci)=><div key={ci} style={{marginBottom:14}}>
-          <p style={{margin:"0 0 5px",fontSize:13,fontWeight:600}}>{cat.cat}</p>
-          <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,overflow:"hidden"}}>
-            {cat.items.map((r,ri)=><div key={ri} style={{padding:"10px 14px",borderBottom:ri<cat.items.length-1?`1px solid ${bd}`:"none"}}>
-              <div style={{display:"flex",alignItems:"center",gap:5,marginBottom:2}}>
-                <span style={{fontSize:12,fontWeight:600}}>{r.n}</span>
-                <span style={{fontSize:8,fontWeight:700,letterSpacing:1,color:r.p==="Essential"?"#E03131":r.p==="Recommended"?"#D9480F":"#0CA678",background:(r.p==="Essential"?"#E03131":r.p==="Recommended"?"#D9480F":"#0CA678")+"10",padding:"1px 5px",borderRadius:3}}>{r.p}</span>
+        {RES.map((cat,ci)=><div key={ci} style={{marginBottom:18}}>
+          <p style={{margin:"0 0 8px",fontSize:16,fontWeight:600}}>{cat.cat}</p>
+          <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,overflow:"hidden"}}>
+            {cat.items.map((r,ri)=><div key={ri} style={{padding:"14px 18px",borderBottom:ri<cat.items.length-1?`1px solid ${bd}`:"none"}}>
+              <div style={{display:"flex",alignItems:"center",gap:7,marginBottom:3}}>
+                <span style={{fontSize:15,fontWeight:600}}>{r.n}</span>
+                <span style={{fontSize:10,fontWeight:700,letterSpacing:1,color:r.p==="Essential"?"#E03131":r.p==="Recommended"?"#D9480F":"#0CA678",background:(r.p==="Essential"?"#E03131":r.p==="Recommended"?"#D9480F":"#0CA678")+"10",padding:"2px 7px",borderRadius:4}}>{r.p}</span>
               </div>
-              <p style={{margin:"0 0 3px",fontSize:10,color:t2}}>{r.u}</p>
-              <div style={{display:"flex",gap:3}}>{r.s.map((s,si)=><Tg key={si} t={s} c={scC[s==="C/P"?"cp":s==="CARS"?"cars":s==="B/B"?"bb":s==="P/S"?"ps":undefined]}/>)}</div>
+              <p style={{margin:"0 0 5px",fontSize:12,color:t2}}>{r.u}</p>
+              <div style={{display:"flex",gap:4}}>{r.s.map((s,si)=><Tg key={si} t={s} c={scC[s==="C/P"?"cp":s==="CARS"?"cars":s==="B/B"?"bb":s==="P/S"?"ps":undefined]}/>)}</div>
             </div>)}
           </div>
         </div>)}
@@ -584,15 +584,15 @@ export default function App(){
       {/* ═══ INSIGHTS ═══ */}
       {tab==="insights"&&<div>
         <Hd t="Practice Test Insights" s="Enter all 4 section scores (118–132) per FL"/>
-        <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:12,marginBottom:14}}>
-          <div style={{display:"grid",gridTemplateColumns:"auto repeat(4,1fr) auto",gap:"3px 5px",alignItems:"center"}}>
+        <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:16,marginBottom:18}}>
+          <div style={{display:"grid",gridTemplateColumns:"auto repeat(4,1fr) auto",gap:"5px 8px",alignItems:"center"}}>
             <div/>
-            {["C/P","CARS","B/B","P/S"].map(s=><p key={s} style={{margin:0,fontSize:9,textTransform:"uppercase",letterSpacing:0.8,color:scC[s==="C/P"?"cp":s==="CARS"?"cars":s==="B/B"?"bb":"ps"],textAlign:"center",fontWeight:600}}>{s}</p>)}<div style={{textAlign:"center",fontSize:9,color:t2,fontWeight:600}}>Total</div>
+            {["C/P","CARS","B/B","P/S"].map(s=><p key={s} style={{margin:0,fontSize:11,textTransform:"uppercase",letterSpacing:0.8,color:scC[s==="C/P"?"cp":s==="CARS"?"cars":s==="B/B"?"bb":"ps"],textAlign:"center",fontWeight:600}}>{s}</p>)}<div style={{textAlign:"center",fontSize:11,color:t2,fontWeight:600}}>Total</div>
             {fls.map((f,fi)=><React.Fragment key={fi}>
-              <p style={{margin:0,fontSize:9,fontWeight:500,whiteSpace:"nowrap",paddingRight:3}}>{f.name}</p>
+              <p style={{margin:0,fontSize:12,fontWeight:500,whiteSpace:"nowrap",paddingRight:5}}>{f.name}</p>
               {["cp","cars","bb","ps"].map(sec=><input key={sec} type="number" min="118" max="132" placeholder="—" value={f[sec]} onChange={e=>updFL(fi,sec,e.target.value)}
-                style={{width:"100%",textAlign:"center",border:`1px solid ${bd}`,borderRadius:5,padding:"5px 1px",fontSize:13,fontFamily:M,fontWeight:600,background:f[sec]?scC[sec]+"10":bg,color:scC[sec],outline:"none",boxSizing:"border-box"}}/>)}
-              <p style={{margin:0,fontSize:11,fontFamily:M,fontWeight:600,color:flsT[fi].total?tx:t2,textAlign:"center"}}>{flsT[fi].total||"—"}</p>
+                style={{width:"100%",textAlign:"center",border:`1px solid ${bd}`,borderRadius:6,padding:"7px 2px",fontSize:15,fontFamily:M,fontWeight:600,background:f[sec]?scC[sec]+"10":bg,color:scC[sec],outline:"none",boxSizing:"border-box"}}/>)}
+              <p style={{margin:0,fontSize:14,fontFamily:M,fontWeight:600,color:flsT[fi].total?tx:t2,textAlign:"center"}}>{flsT[fi].total||"—"}</p>
             </React.Fragment>)}
           </div>
         </div>
@@ -600,49 +600,49 @@ export default function App(){
         {done.length>0?<div>
           {/* Score Trend */}
           <Hd t="Score Trend" s={`${done.length} FL${done.length>1?"s":""} completed`}/>
-          <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:14,marginBottom:14}}>
-            <div style={{display:"flex",justifyContent:"space-around",alignItems:"flex-end",height:110,paddingBottom:4}}>
-              {flsT.map((f,i)=>{if(!f.total)return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:3}}><div style={{width:18,height:2,background:"#EDEBE8",borderRadius:2}}/><p style={{margin:0,fontSize:7,color:t2}}>—</p></div>;
+          <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:18,marginBottom:18}}>
+            <div style={{display:"flex",justifyContent:"space-around",alignItems:"flex-end",height:140,paddingBottom:6}}>
+              {flsT.map((f,i)=>{if(!f.total)return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:4}}><div style={{width:22,height:3,background:"#EDEBE8",borderRadius:2}}/><p style={{margin:0,fontSize:9,color:t2}}>—</p></div>;
                 const pct=Math.max(5,Math.min(100,(f.total-472)/(528-472)*100));
-                return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:3}}>
-                  <p style={{margin:0,fontFamily:M,fontSize:10,fontWeight:600}}>{f.total}</p>
-                  <div style={{width:18,height:`${pct}%`,background:`linear-gradient(to top,${ac},${ac}88)`,borderRadius:3}}/>
-                  <p style={{margin:0,fontSize:7,color:t2,textAlign:"center"}}>{f.name.replace("AAMC ","")}</p>
+                return<div key={i} style={{flex:1,display:"flex",flexDirection:"column",alignItems:"center",gap:4}}>
+                  <p style={{margin:0,fontFamily:M,fontSize:13,fontWeight:600}}>{f.total}</p>
+                  <div style={{width:24,height:`${pct}%`,background:`linear-gradient(to top,${ac},${ac}88)`,borderRadius:4}}/>
+                  <p style={{margin:0,fontSize:10,color:t2,textAlign:"center"}}>{f.name.replace("AAMC ","")}</p>
                 </div>})}
             </div>
           </div>
 
           {avgs&&<>
             <Hd t="Section Averages"/>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:5,marginBottom:14}}>
-              {Object.entries(avgs).map(([k,v])=>{const isW=weakK&&weakK[0]===k;return<div key={k} style={{background:cd,borderRadius:7,border:isW?`2px solid #E03131`:`1px solid ${bd}`,padding:"9px 6px",textAlign:"center",position:"relative"}}>
-                {isW&&<div style={{position:"absolute",top:3,right:3,fontSize:7,fontWeight:700,color:"#E03131"}}>FOCUS</div>}
-                <p style={{margin:0,fontSize:20,fontFamily:M,fontWeight:600,color:scC[k]}}>{v}</p>
-                <p style={{margin:"1px 0 0",fontSize:9,color:t2}}>{scN[k]}</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:8,marginBottom:18}}>
+              {Object.entries(avgs).map(([k,v])=>{const isW=weakK&&weakK[0]===k;return<div key={k} style={{background:cd,borderRadius:10,border:isW?`2px solid #E03131`:`1px solid ${bd}`,padding:"14px 8px",textAlign:"center",position:"relative"}}>
+                {isW&&<div style={{position:"absolute",top:5,right:5,fontSize:9,fontWeight:700,color:"#E03131"}}>FOCUS</div>}
+                <p style={{margin:0,fontSize:26,fontFamily:M,fontWeight:600,color:scC[k]}}>{v}</p>
+                <p style={{margin:"2px 0 0",fontSize:11,color:t2}}>{scN[k]}</p>
               </div>})}
             </div>
 
             <Hd t="Study Recommendations"/>
-            <div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,overflow:"hidden"}}>
-              {weakK&&<div style={{padding:"11px 14px",borderBottom:`1px solid ${bd}`}}>
-                <div style={{display:"flex",alignItems:"center",gap:5,marginBottom:3}}><span style={{fontSize:13}}>🎯</span><span style={{fontWeight:600,fontSize:11}}>Priority: {scN[weakK[0]]}</span><Tg t={`avg ${weakK[1]}`} c="#E03131"/></div>
-                <p style={{margin:0,fontSize:10,color:t2}}>
+            <div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,overflow:"hidden"}}>
+              {weakK&&<div style={{padding:"14px 18px",borderBottom:`1px solid ${bd}`}}>
+                <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:4}}><span style={{fontSize:16}}>🎯</span><span style={{fontWeight:600,fontSize:14}}>Priority: {scN[weakK[0]]}</span><Tg t={`avg ${weakK[1]}`} c="#E03131"/></div>
+                <p style={{margin:0,fontSize:12,color:t2}}>
                   {weakK[0]==="ps"?"Expected — P/S is new content. Keep Anki daily + review P/S Section Bank wrong answers. Focus on confusing FC7/FC8 terms."
                   :weakK[0]==="cars"?"CARS improves with daily practice. Focus on 10 min/passage timing, main idea annotation, and reviewing reasoning behind wrong answers."
                   :weakK[0]==="cp"?"Review equations (4A–4E), unit conversions, and Orgo mechanisms (5C–5D). Focus on passage reasoning, not just content recall."
                   :"Review organ systems (3A–3B) and metabolism (1D). Focus on experimental reasoning in passages and amino acid properties (1A)."}
                 </p>
               </div>}
-              {done.length>=2&&<div style={{padding:"11px 14px",borderBottom:`1px solid ${bd}`}}>
-                <div style={{display:"flex",alignItems:"center",gap:5,marginBottom:3}}><span style={{fontSize:13}}>📈</span><span style={{fontWeight:600,fontSize:11}}>Trend</span></div>
-                <p style={{margin:0,fontSize:10,color:t2}}>
+              {done.length>=2&&<div style={{padding:"14px 18px",borderBottom:`1px solid ${bd}`}}>
+                <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:4}}><span style={{fontSize:16}}>📈</span><span style={{fontWeight:600,fontSize:14}}>Trend</span></div>
+                <p style={{margin:0,fontSize:12,color:t2}}>
                   {done[done.length-1].total>done[0].total?`+${done[done.length-1].total-done[0].total} points since first FL. Momentum is good.`
                   :"Score plateauing or dipped. Shift strategy: focus on error categorization (content gap vs reasoning vs timing) rather than more questions."}
                 </p>
               </div>}
-              <div style={{padding:"11px 14px"}}>
-                <div style={{display:"flex",alignItems:"center",gap:5,marginBottom:3}}><span style={{fontSize:13}}>⏱️</span><span style={{fontWeight:600,fontSize:11}}>{dtM} days remaining</span></div>
-                <p style={{margin:0,fontSize:10,color:t2}}>
+              <div style={{padding:"14px 18px"}}>
+                <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:4}}><span style={{fontSize:16}}>⏱️</span><span style={{fontWeight:600,fontSize:14}}>{dtM} days remaining</span></div>
+                <p style={{margin:0,fontSize:12,color:t2}}>
                   {dtM>30?"Still in content phase. Build knowledge before worrying about scores."
                   :dtM>14?"Shift fully to AAMC materials. Every question from here should be AAMC."
                   :"Final stretch. Review error journal + light Anki. Trust your preparation."}
@@ -651,27 +651,27 @@ export default function App(){
             </div>
           </>}
         </div>
-        :<div style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,padding:"24px 18px",textAlign:"center"}}>
-          <p style={{margin:0,fontSize:24}}>📊</p>
-          <p style={{margin:"6px 0 2px",fontWeight:600,fontSize:13}}>No data yet</p>
-          <p style={{margin:0,fontSize:11,color:t2}}>Enter all 4 section scores for any FL to unlock analytics, trends, and recommendations.</p>
+        :<div style={{background:cd,borderRadius:12,border:`1px solid ${bd}`,padding:"32px 24px",textAlign:"center"}}>
+          <p style={{margin:0,fontSize:32}}>📊</p>
+          <p style={{margin:"8px 0 3px",fontWeight:600,fontSize:16}}>No data yet</p>
+          <p style={{margin:0,fontSize:13,color:t2}}>Enter all 4 section scores for any FL to unlock analytics, trends, and recommendations.</p>
         </div>}
       </div>}
 
       {/* ═══ TIMELINE ═══ */}
       {tab==="timeline"&&<div>
         <Hd t="Timeline" s="Apr 16 – Aug 22"/>
-        <div style={{position:"relative",paddingLeft:22}}>
-          <div style={{position:"absolute",left:8,top:4,bottom:4,width:2,background:bd}}/>
-          {PHASES.map((p,i)=>{const now=T>=p.s&&T<=p.f,past=T>p.f,dur=dB(p.s,p.f);return<div key={p.id} style={{position:"relative",paddingBottom:i<PHASES.length-1?12:0,opacity:past?0.4:1}}>
-            <div style={{position:"absolute",left:-17,top:5,width:10,height:10,borderRadius:"50%",background:now?p.c:past?"#CCC":cd,border:`2px solid ${now?p.c:past?"#CCC":bd}`,zIndex:1}}/>
-            <div style={{background:cd,borderRadius:8,border:now?`2px solid ${p.c}`:`1px solid ${bd}`,padding:"10px 14px"}}>
+        <div style={{position:"relative",paddingLeft:28}}>
+          <div style={{position:"absolute",left:10,top:4,bottom:4,width:3,background:bd,borderRadius:2}}/>
+          {PHASES.map((p,i)=>{const now=T>=p.s&&T<=p.f,past=T>p.f,dur=dB(p.s,p.f);return<div key={p.id} style={{position:"relative",paddingBottom:i<PHASES.length-1?14:0,opacity:past?0.4:1}}>
+            <div style={{position:"absolute",left:-22,top:7,width:13,height:13,borderRadius:"50%",background:now?p.c:past?"#CCC":cd,border:`2px solid ${now?p.c:past?"#CCC":bd}`,zIndex:1}}/>
+            <div style={{background:cd,borderRadius:10,border:now?`2px solid ${p.c}`:`1px solid ${bd}`,padding:"14px 18px"}}>
               <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
-                <div><span style={{fontSize:14,marginRight:4}}>{p.e}</span><span style={{fontWeight:600,fontSize:11}}>{p.l}</span></div>
-                <span style={{fontSize:9,fontFamily:M,color:t2,whiteSpace:"nowrap"}}>{dur===0?fm(p.s):`${fm(p.s)}–${fm(p.f)}`}</span>
+                <div><span style={{fontSize:18,marginRight:6}}>{p.e}</span><span style={{fontWeight:600,fontSize:15}}>{p.l}</span></div>
+                <span style={{fontSize:11,fontFamily:M,color:t2,whiteSpace:"nowrap"}}>{dur===0?fm(p.s):`${fm(p.s)}–${fm(p.f)}`}</span>
               </div>
-              <p style={{margin:"3px 0 0",fontSize:10,color:t2}}>{p.d}{dur>0&&` · ${dur}d`}</p>
-              <div style={{marginTop:6,height:3,background:"#EDEBE8",borderRadius:100,overflow:"hidden"}}><div style={{width:now?`${Math.round(dB(p.s,T)/dur*100)}%`:past?"100%":"0%",height:"100%",background:p.c,borderRadius:100}}/></div>
+              <p style={{margin:"4px 0 0",fontSize:13,color:t2}}>{p.d}{dur>0&&` · ${dur}d`}</p>
+              <div style={{marginTop:8,height:4,background:"#EDEBE8",borderRadius:100,overflow:"hidden"}}><div style={{width:now?`${Math.round(dB(p.s,T)/dur*100)}%`:past?"100%":"0%",height:"100%",background:p.c,borderRadius:100}}/></div>
             </div>
           </div>})}
         </div>
