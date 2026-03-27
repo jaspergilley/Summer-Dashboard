@@ -89,25 +89,25 @@ const PHASES=[
 
 const WK=[
   {w:1,dt:"Apr 25–May 1",ph:"Content",c:"#5B5FC7",fo:"P/S: Sensation, Perception, Vision (FC6)",
-    bk:[{t:"AM 2.5h",d:"P/S: KA 300-pg doc — 6A (Sensing the Environment). Make Anki cards for every term.",x:"ps"},{t:"MID 1.5h",d:"CARS: 2 Jack Westin passages timed (10 min). Review logic of every wrong answer.",x:"cars"},{t:"PM 2h",d:"Review: Orgo mechanisms (SN1/SN2, E1/E2, carbonyls) from CHEM 233. Revisit amino acid structures & properties (1A).",x:"sci"}],
+    bk:[{t:"AM 3.5h",d:"P/S: KA 300-pg doc — 6A (Sensing the Environment). Make Anki cards for every term.",x:"ps"},{t:"MID 2h",d:"CARS: 3 Jack Westin passages timed (10 min). Review logic of every wrong answer.",x:"cars"},{t:"PM 2.5h",d:"Review: Orgo mechanisms (SN1/SN2, E1/E2, carbonyls) from CHEM 233. Revisit amino acid structures & properties (1A).",x:"sci"}],
     ml:"6A complete. Orgo refreshed. Amino acids revisited. CARS habit established."},
   {w:2,dt:"May 2–8",ph:"Content",c:"#5B5FC7",fo:"P/S: Cognition, Memory, Language, Emotion (FC6–7)",
-    bk:[{t:"AM 2.5h",d:"P/S: 6B (Cognition, Memory, Consciousness) + 6C (Emotion, Stress) + Anki.",x:"ps"},{t:"MID 1.5h",d:"CARS: 2 passages. Start annotating main idea per paragraph.",x:"cars"},{t:"PM 2h",d:"Review: CAPS 205/206 organ systems — cardiovascular, renal, respiratory. Revisit metabolism pathways (1D) & molecular bio (1B).",x:"sci"}],
+    bk:[{t:"AM 3.5h",d:"P/S: 6B (Cognition, Memory, Consciousness) + 6C (Emotion, Stress) + Anki.",x:"ps"},{t:"MID 2h",d:"CARS: 3 passages. Start annotating main idea per paragraph.",x:"cars"},{t:"PM 2.5h",d:"Review: CAPS 205/206 organ systems — cardiovascular, renal, respiratory. Revisit metabolism pathways (1D) & molecular bio (1B).",x:"sci"}],
     ml:"FC6 complete. 120+ Anki cards. Physiology + metabolism reviewed."},
   {w:3,dt:"May 9–15",ph:"Content",c:"#5B5FC7",fo:"P/S: Behavior, Personality, Disorders, Learning (FC7)",
-    bk:[{t:"AM 2.5h",d:"P/S: 7A (Personality, Disorders, Motivation) + 7B (Social Processes) + 7C (Learning).",x:"ps"},{t:"MID 1.5h",d:"CARS: 2–3 passages. Target 8–9 min/passage.",x:"cars"},{t:"PM 2h",d:"Review: Physics equations (4A–4E) + Gen Chem calculations + Bio passages. Revisit genetics (1C) & organ systems (3A–3B).",x:"sci"}],
+    bk:[{t:"AM 3.5h",d:"P/S: 7A (Personality, Disorders, Motivation) + 7B (Social Processes) + 7C (Learning).",x:"ps"},{t:"MID 2h",d:"CARS: 3 passages. Target 8–9 min/passage.",x:"cars"},{t:"PM 2.5h",d:"Review: Physics equations (4A–4E) + Gen Chem calculations + Bio passages. Revisit genetics (1C) & organ systems (3A–3B).",x:"sci"}],
     ml:"FC7 complete. 250+ Anki cards. Covered topics revisited. Sat: Diagnostic FL (3rd party)."},
   {w:4,dt:"May 16–22",ph:"Practice",c:"#2B8A3E",fo:"P/S: Self, Social, Culture (FC8–10) + FL Review",
-    bk:[{t:"AM 2.5h",d:"P/S: 8A–8C (Self & Social) + 9A–9B (Culture, Demographics) + 10A (Inequality).",x:"ps"},{t:"MID 1.5h",d:"CARS: Begin AAMC CARS Qbank. Review reasoning behind every answer.",x:"cars"},{t:"PM 2.5h",d:"FL1 deep review + AAMC Qbanks (Bio, Chem, P/S). Revisit covered B/B topics (1A–1D, 2A–2C) with practice passages. BCCRH lit review evenings.",x:"sci"}],
+    bk:[{t:"AM 3h",d:"P/S: 8A–8C (Self & Social) + 9A–9B (Culture, Demographics) + 10A (Inequality).",x:"ps"},{t:"MID 2h",d:"CARS: Begin AAMC CARS Qbank. Review reasoning behind every answer.",x:"cars"},{t:"PM 3h",d:"FL1 deep review + AAMC Qbanks (Bio, Chem, P/S). Revisit covered B/B topics (1A–1D, 2A–2C) with practice passages. BCCRH lit review evenings.",x:"sci"}],
     ml:"ALL P/S content complete. FL 1 reviewed. Covered topics reinforced. BCCRH started."},
   {w:5,dt:"May 23–28",ph:"Practice",c:"#2B8A3E",fo:"Section Banks + FL 2 + P/S Consolidation",
-    bk:[{t:"AM 2h",d:"AAMC Section Banks: B/B + C/P (focus on passage reasoning, not recall).",x:"sci"},{t:"MID 1.5h",d:"CARS: AAMC CARS Qbank daily.",x:"cars"},{t:"PM 2.5h",d:"P/S: Anki review + AAMC P/S Section Bank. 30 min dedicated review of covered C/P topics (5A–5E) & Gen Chem (4A–4E). BCCRH draft.",x:"ps"}],
+    bk:[{t:"AM 3h",d:"AAMC Section Banks: B/B + C/P (focus on passage reasoning, not recall).",x:"sci"},{t:"MID 2h",d:"CARS: AAMC CARS Qbank daily.",x:"cars"},{t:"PM 3h",d:"P/S: Anki review + AAMC P/S Section Bank. 45 min dedicated review of covered C/P topics (5A–5E) & Gen Chem (4A–4E). BCCRH draft.",x:"ps"}],
     ml:"Sat May 23: FL 2. Section Banks ~40%. Old topics revisited. BCCRH intro drafted."},
   {w:6,dt:"Jun 2–9",ph:"AAMC",c:"#E8590C",fo:"Finish Section Banks + AAMC FL 1",
-    bk:[{t:"AM 2.5h",d:"Finish all AAMC Section Banks. Review every wrong answer by content category.",x:"sci"},{t:"MID 1.5h",d:"CARS: Finish AAMC CARS Qbank.",x:"cars"},{t:"PM 2.5h",d:"P/S: Weak areas from SB + Anki + targeted KA videos for hard FC7/FC8 topics. 45 min cumulative review: cycle through all covered topics from Wk 1–5 using practice passages.",x:"ps"}],
+    bk:[{t:"AM 3h",d:"Finish all AAMC Section Banks. Review every wrong answer by content category.",x:"sci"},{t:"MID 2h",d:"CARS: Finish AAMC CARS Qbank.",x:"cars"},{t:"PM 3h",d:"P/S: Weak areas from SB + Anki + targeted KA videos for hard FC7/FC8 topics. 1h cumulative review: cycle through all covered topics from Wk 1–5 using practice passages.",x:"ps"}],
     ml:"Sat Jun 6: AAMC FL 1. All Section Banks done. Comprehensive review of old topics."},
   {w:7,dt:"Jun 13–19",ph:"Final",c:"#862E9C",fo:"AAMC FLs 2 & 3 + Error Journal",
-    bk:[{t:"AM 2h",d:"FL review → error journal: categorize misses by CC (1A, 5E, 7B, etc).",x:"fl"},{t:"MID 1.5h",d:"CARS: AAMC materials only. Tighten passage strategy.",x:"cars"},{t:"PM 3h",d:"Targeted drills on FL weak CCs. 1h dedicated review rotation: Orgo mechanisms (5C–5D), Bio systems (3A–3B), metabolism (1D), genetics (1C). Cycle through all old topics by CC.",x:"sci"}],
+    bk:[{t:"AM 2.5h",d:"FL review → error journal: categorize misses by CC (1A, 5E, 7B, etc).",x:"fl"},{t:"MID 2h",d:"CARS: AAMC materials only. Tighten passage strategy.",x:"cars"},{t:"PM 3.5h",d:"Targeted drills on FL weak CCs. 1.5h dedicated review rotation: Orgo mechanisms (5C–5D), Bio systems (3A–3B), metabolism (1D), genetics (1C). Cycle through all old topics by CC.",x:"sci"}],
     ml:"Tue Jun 16: AAMC FL 2. Sat Jun 20: AAMC FL 3. Old topics systematically revisited."},
   {w:8,dt:"Jun 20–25",ph:"Final",c:"#862E9C",fo:"AAMC FL 4 + Wind Down",
     bk:[{t:"Jun 20–22",d:"AAMC FL 4 + thorough review + final pass on weakest CCs.",x:"fl"},{t:"Jun 23–24",d:"Light: error journal review, P/S Anki, CARS timing. No new content.",x:"cars"},{t:"Jun 25",d:"REST — no studying. Prep materials, ID, snacks. Sleep early.",x:"rest"}],
@@ -465,7 +465,7 @@ export default function App(){
       {tab==="plan"&&<div>
         <Hd t="8-Week Study Plan" s="Mapped to AAMC Foundational Concepts · Tap to expand"/>
         <div style={{background:"linear-gradient(135deg,#862E9C12,#E8590C08)",borderRadius:10,padding:"11px 14px",marginBottom:14,border:"1px solid #862E9C20"}}>
-          <p style={{margin:0,fontSize:11,fontWeight:600,color:"#862E9C"}}>~6h/day · 6 days/week · Wks 1–4: P/S content (FC6→FC10) + daily review · Wks 4–8: Practice, AAMC FLs & systematic review of covered topics</p>
+          <p style={{margin:0,fontSize:11,fontWeight:600,color:"#862E9C"}}>~8h/day · 6 days/week · Wks 1–4: P/S content (FC6→FC10) + daily review · Wks 4–8: Practice, AAMC FLs & systematic review of covered topics</p>
           <p style={{margin:"2px 0 0",fontSize:10,color:t2}}>Every week's focus maps directly to AAMC Foundational Concepts so you cover the entire P/S outline systematically.</p>
         </div>
         {WK.map((w,wi)=>{const op=xWk===wi;const days=["Mon","Tue","Wed","Thu","Fri","Sat"];return<div key={wi} style={{background:cd,borderRadius:10,border:`1px solid ${bd}`,marginBottom:8,overflow:"hidden"}}>
